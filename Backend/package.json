@@ -8,7 +8,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "test": "node --check index.js",
+    "test": "node --check index.js && jest",
     "dev": "nodemon index.js"
   },
   "dependencies": {
@@ -34,7 +34,15 @@
     "xlsx": "^0.18.5"
   },
   "devDependencies": {
+    "jest": "29.7.0",
     "nodemon": "^3.1.14",
-    "pidusage": "^4.0.1"
+    "pidusage": "^4.0.1",
+    "supertest": "7.1.4"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ]
   }
 }

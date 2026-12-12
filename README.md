@@ -62,6 +62,24 @@ This platform provides a comprehensive environment for conducting technical asse
 
 ---
 
+## 🧪 Automated Testing
+
+| Suite | Tool | Location | What it covers |
+|---|---|---|---|
+| Backend API & middleware | Jest + Supertest | [`Backend/tests/`](./Backend/tests) | Auth input validation (boundaries, malformed input), NoSQL-injection sanitizer, JWT auth & admin guards, regression test for the random-logout bug |
+| Frontend E2E | Playwright | [`frontend/e2e/`](./frontend/e2e) | Login flow, client-side validation, captcha gating, role-based redirects, route guards, session expiry |
+| Load & stress | autocannon | [`load_testing/`](./load_testing) | 500-candidate exam simulations, throughput, rate limiting |
+
+```bash
+cd Backend && pnpm test            # syntax check + Jest suite (no database needed)
+cd frontend && pnpm run test:e2e   # Playwright (backend calls are mocked)
+# first time only: pnpm exec playwright install chromium
+```
+
+The Jest and Playwright suites run in GitHub Actions on every push and pull request to `main`. Load tests are run manually.
+
+---
+
 ## 🛠️ Technology Stack
 
 ### Frontend
