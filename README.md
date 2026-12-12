@@ -52,6 +52,16 @@ This platform provides a comprehensive environment for conducting technical asse
 
 ---
 
+## 👥 Team & Roles
+
+| Member | Role | Key Contributions |
+|---|---|---|
+| **Love Varshney** | QA & Testing Lead | Load & stress testing (500-candidate exam simulations), performance benchmarking, rate-limiter & security testing, bug investigation and reports (see [`load_testing/`](./load_testing)) |
+| **Sarthak Kaushik** | Backend & Infrastructure | Express/MongoDB backend, Judge0 execution pipeline, Redis rate limiting, security hardening, AWS deployment |
+| **Anurag Gupta** | Frontend & Proctoring | React UI, camera proctoring, admin dashboard features, Groq AI integration, Render deployment |
+
+---
+
 ## 🛠️ Technology Stack
 
 ### Frontend
